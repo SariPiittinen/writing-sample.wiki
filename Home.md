@@ -2,7 +2,7 @@
 1. [Heading 2](#Heading-2)
 2. [Heading 3](#Heading-3)
 
-
+![](https://github.com/SariPiittinen/writing-sample/blob/main/Oop22_250.png?raw=true)
 
 # Heading 1
 
