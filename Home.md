@@ -1,6 +1,7 @@
 # Table of Contents
 1. [Heading 2](#Heading-2)
 2. [Heading 3](#Heading-3)
+3. [Heading 4](#Heading-4)
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/Oop22_250.png?raw=true)
 
