@@ -23,3 +23,8 @@ Welcome to the writing-sample wiki!
 
 Email: [saripiit@gmail.com](mailto:saripiit@gmail.com)
 
+<div align="left2>
+<a href="https://www.youtube.com/watch?v=0YnhhDGcX2o">
+<img src="https://img.youtube.com/vi/0YnhhDGcX2o/0.jpg" style="width:100%;">
+</a>
+</div>
