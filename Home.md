@@ -1,3 +1,9 @@
+# Table of Contents
+1. [Heading 2](#Heading-2)
+2. [Heading 3](#Heading-3)
+
+
+
 # Heading 1
 
 Here is my text.
@@ -14,5 +20,5 @@ Here is my text.
 
 Welcome to the writing-sample wiki!
 
-![smirk22112](https://user-images.githubusercontent.com/131857071/234515239-2741e710-b4d4-4179-9d1d-16b4532d4d46.png)
+Email: [saripiit@gmail.com](mailto:saripiit@gmail.com)
 
