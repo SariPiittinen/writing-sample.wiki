@@ -8,7 +8,7 @@
 ## What is Twitch?
 [Twitch](https://www.twitch.tv/) is a website used for live streaming different types of content. There is a mobile app by the same name, but this guide is for the website platform.
 ### What can you do on Twitch?
-Twitch is a website and app that allows you to:
+Twitch allows you to:
 - Watch, follow and subscribe to channels (live streams)
 - Stream your own live content
 
