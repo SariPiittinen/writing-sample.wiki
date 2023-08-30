@@ -1,9 +1,9 @@
 # Table of Contents
 1. [Concept: What is Twitch?](#what-is-twitch)
-2. [How to discover channels on Twitch](#how-to-discover-channels-on-twitch)
+2. [How to discover channels](#how-to-discover-channels)
 3. [How to follow channels](#how-to-follow-channels)
 4. [How to subscribe to channels](#how-to-subscribe-to-channels)
-5. [How to stream live on Twitch](#how-to-stream-live-on-twitch)
+5. [How to stream live](#how-to-stream-live)
 
 ### What is Twitch?
 [Twitch](https://www.twitch.tv/) is a website used for live streaming different types of content. There is a mobile app by the same name, but this guide is for the website platform.
@@ -16,7 +16,7 @@ The different types of content include, for example, gameplay, music, and art.
 
 You can use Twitch to watch content and find communities based on your interests. You can also live stream your own content. 
 
-## How to discover channels on Twitch
+## How to discover channels
 ### Summary
 Here you find out how to discover live stream channels to watch on Twitch based on your interests.
 ### Prerequisites
@@ -72,7 +72,7 @@ Make sure you have a Twitch account and are logged in. Subcribing also requires 
 ### Result
 Congrats! You now know how to subscribe to a channel.
 
-## How to stream live on Twitch
+## How to stream live
 ### Summary
 
 ### Prerequisites
