@@ -1,8 +1,9 @@
 # Table of Contents
 1. [Concept: What is Twitch?](#what-is-twitch)
 2. [How to discover channels on Twitch](#how-to-discover-channels-on-twitch)
-3. [How to follow and subscribe to channels](#how-to-follow-and-subscribe-to-channels)
-4. [How to stream live on Twitch](#how-to-stream-live-on-twitch)
+3. [How to follow channels](#how-to-follow-channels)
+4. [How to subscribe to channels](#how-to-subscribe-to-channels)
+5. [How to stream live on Twitch](#how-to-stream-live-on-twitch)
 
 ### What is Twitch?
 [Twitch](https://www.twitch.tv/) is a website used for live streaming different types of content.
@@ -29,14 +30,25 @@ Make sure you are connected to the internet. Watching Twitch channels does not r
 ### Result
 Congrats! You can now discover interesting channels to watch in a variety of ways.
 
-
-## How to follow and subscribe to channels
+## How to follow channels
 ### Summary
-There are some reasons why you might be interested in following or subscribing to a channel.
+There are some reasons why you might be interested in following a channel.
 
 Following a channel adds it to your list of followed channels in the website's left-hand bar and allows you to know when a stream is live. You may also activate email notifications for this. Following channels is free.
+### Prerequisites
+Make sure you have a Twitch account and are logged in to follow channels.
+### Steps
+1. Sign up or log in with your Twitch account by clicking the icon on the top right of the website. Follow the instructions to create your account or log in.
+2. Open a channel that you are interested in following.
+3. Click the heart icon under the stream. 
+### Result
+You can now follow interesting channels and know when your favourite streamers are live!
 
-Subscription is a way of supporting a channel on Twitch for a monthly fee. Subscribing to a channel gives you:
+## How to subscribe to channels
+### Summary
+Subscription is a way of supporting a channel on Twitch for a monthly fee. The streamer receives a portion of each subscriptions. 
+
+Subscribing to a channel gives you:
 - ad-free viewing of the channel
 - access to the channel's Custom Emotes to use across Twitch
 - a Sub Badge next to your username in the channel's chat
@@ -44,14 +56,19 @@ Subscription is a way of supporting a channel on Twitch for a monthly fee. Subsc
 - other channel-specific benefits.
 
 ### Prerequisites
-Make sure you have a Twitch account and are logged in to follow or subscribe to channels. Subcribing also requires either a legit payment method or an Amazon Prime account.
+Make sure you have a Twitch account and are logged in to subscribe to channels. Subcribing also requires either a legit payment method or an Amazon Prime account.
 ### Steps
 1. Sign up or log in with your Twitch account by clicking the icon on the top right of the website. Follow the instructions to create your account or log in.
-2. Open a channel that you are interested in following.
-3. Click the heart icon under the stream. 
+2. Open a channel that you are interested in subscribing to.
+3. Click the "Subscribe" or "Resubscribe" option under the stream.
+4. Select the option you are interested in:
+- Click "subscribe" to begin your subscription with the default monthly fee.
+- Click "Go above and beyond" if you would like to support the channel with a higher monthly fee.
+- Click "Save by subscribing for longer" if you would like to pay for several months at once.
+5.
+6. To manage your subscriptions or to unsubscribe, click your profile icon in the top right corner and click "Subscriptions".
 ### Result
-
-
+Congrats! You now know how to subscribe to a channel.
 
 ## How to stream live on Twitch
 ### Summary
