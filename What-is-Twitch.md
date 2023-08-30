@@ -1,13 +1,13 @@
 ### Summary
 Here you find information about the basic features of the live streaming platform [Twitch](https://www.twitch.tv/).
 ### Detailed overview
-The Twitch platform allows you to:
+Twitch is a website and app that allows you to:
 - Watch streams
 - Stream live content
 ### Example
 You can use Twitch to watch content and find communities based on your interests. You can also live stream your own content.
 
-## How to discover channels on Twitch
+## Task 1: How to discover channels on Twitch
 ### Summary
 Here you find out how to discover live stream channels to watch on Twitch based on your interests.
 ### Prerequisites
