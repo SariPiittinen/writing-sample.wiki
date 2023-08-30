@@ -41,6 +41,7 @@ Make sure you have a Twitch account and are logged in to follow channels.
 1. Sign up or log in with your Twitch account by clicking the icon on the top right of the website. Follow the instructions to create your account or log in.
 2. Open a channel that you are interested in following.
 3. Click the heart icon under the stream. 
+4. To unfollow a stream, click the heart icon again.
 ### Result
 You can now follow interesting channels and know when your favourite streamers are live!
 
