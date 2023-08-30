@@ -23,10 +23,10 @@ Here you find out how to discover live stream channels to watch on Twitch based 
 Make sure you are connected to the internet. Watching Twitch channels does not require an account. However, personalized recommendations are only available once you are logged in.
 ### Steps
 1. Open the front page of Twitch.
-2. Browse recommended channels on the left-hand column or on the front page. These may be based on your geographical location.
-3. Click interesting categories to find more channels with similar content. The gameplay categories are based on game titles. Other categories include, for example, Music, Just Chatting, Art, or Animals, Aquariums, and Zoos.
-4. Click to open a channel that looks interesting.
-5. New recommendations appear on the bottom of the left-hand colums. These recommendations are based on the channel you are currently watching.
+2. Browse recommended channels on the left-hand side column or on the front page. These may be influenced by your geographical location.
+3. Click "Browse" to find categories with similar content. The gameplay categories are based on game titles. Other categories include, for example, Music, IRL, Just Chatting, Art, or Animals, Aquariums, and Zoos.
+4. Click to open a channel that looks interesting by using any of the approaches above.
+5. You can see new recommendations appear on the bottom of the left-hand side column. These recommendations are based on the channel you are currently watching.
 ### Result
 Congrats! You can now discover interesting channels to watch in a variety of ways.
 
