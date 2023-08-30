@@ -1,4 +1,9 @@
-### Summary
+# Table of Contents
+1. [Concept: What is Twitch?](#Concept:-What-is-Twitch?)
+2. [Task 1: How to discover channels on Twitch](#Task-1:-How-to-discover-channels-on-Twitch)
+3. [Task 2: How to ](#Heading-4)
+
+### Concept: What is Twitch?
 Here you find information about the basic features of the live streaming platform [Twitch](https://www.twitch.tv/).
 ### Detailed overview
 Twitch is a website and app that allows you to:
