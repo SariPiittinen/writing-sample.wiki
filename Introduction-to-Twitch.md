@@ -32,8 +32,6 @@ Congrats! You can now discover interesting channels to watch in a variety of way
 
 ## How to follow channels
 ### Summary
-There are some reasons why you might be interested in following a channel.
-
 Following a channel adds it to your list of followed channels in the website's left-hand bar and allows you to know when a stream is live. You may also activate email notifications for this. Following channels is free.
 ### Prerequisites
 Make sure you have a Twitch account and are logged in to follow channels.
@@ -41,7 +39,7 @@ Make sure you have a Twitch account and are logged in to follow channels.
 1. Sign up or log in with your Twitch account by clicking the icon on the top right of the website. Follow the instructions to create your account or log in.
 2. Open a channel that you are interested in following.
 3. Click the heart icon under the stream. 
-4. To unfollow a stream, click the heart icon again.
+4. To unfollow a channel, click the heart icon again.
 ### Result
 You can now follow interesting channels and know when your favourite streamers are live!
 
