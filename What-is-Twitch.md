@@ -11,7 +11,7 @@ You can use Twitch to watch content and find communities based on your interests
 ### Summary
 Here you find out how to discover live stream channels to watch on Twitch based on your interests.
 ### Prerequisites
-Watching Twitch channels does not require an account. Some discovery options for channels are only available once you are logged in.
+Watching Twitch channels does not require an account. Personalized recommendations are only available once you are logged in.
 ### Steps
 1. Open the front page of Twitch.
 2. Browse recommended channels on the left-hand column or on the front page. These may be based on your geographical location.
