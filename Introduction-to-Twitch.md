@@ -5,7 +5,7 @@
 4. [How to subscribe to channels](#how-to-subscribe-to-channels)
 5. [How to stream live](#how-to-stream-live)
 
-### What is Twitch?
+## What is Twitch?
 [Twitch](https://www.twitch.tv/) is a website used for live streaming different types of content. There is a mobile app by the same name, but this guide is for the website platform.
 ### What can you do on Twitch?
 Twitch is a website and app that allows you to:
