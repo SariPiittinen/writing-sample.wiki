@@ -1,5 +1,5 @@
 # Table of Contents
-1. [Concept: What is Twitch?](#what-is-twitch)
+1. [What is Twitch?](#what-is-twitch)
 2. [How to discover channels](#how-to-discover-channels)
 3. [How to follow channels](#how-to-follow-channels)
 4. [How to subscribe to channels](#how-to-subscribe-to-channels)
