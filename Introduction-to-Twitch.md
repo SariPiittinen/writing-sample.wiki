@@ -63,10 +63,10 @@ Make sure you have a Twitch account and are logged in. Subcribing also requires 
 2. Open a channel that you are interested in subscribing to.
 3. Click the "Subscribe" or "Resubscribe" option under the stream.
 4. Select the option you are interested in:
-- Click "subscribe" to begin your subscription with the default monthly fee.
+- Click "Subscribe" to begin your subscription with the default monthly fee.
 - Click "Go above and beyond" if you would like to support the channel with a higher monthly fee.
 - Click "Save by subscribing for longer" if you would like to pay for several months at once.
-- If you have an Amazon Prime subscription, you can select "Use Prime Sub" to subscribe to one channel each month at no added cost.
+- If you have an Amazon Prime subscription, select "Use Prime Sub" to subscribe to one channel each month at no additional cost.
 5.
 6. To manage your subscriptions or to unsubscribe, click your profile icon in the top right corner and click "Subscriptions". 
 ### Result
