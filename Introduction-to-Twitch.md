@@ -34,7 +34,7 @@ Congrats! You can now discover interesting channels to watch in a variety of way
 ### Summary
 Following a channel adds it to your list of followed channels in the website's left-hand bar and allows you to know when a stream is live. You may also activate email notifications for this. Following channels is free.
 ### Prerequisites
-Make sure you have a Twitch account and are logged in to follow channels.
+Make sure you have a Twitch account and are logged in.
 ### Steps
 1. Sign up or log in with your Twitch account by clicking the icon on the top right of the website. Follow the instructions to create your account or log in.
 2. Open a channel that you are interested in following.
@@ -54,8 +54,10 @@ Subscribing to a channel gives you:
 - 1.2x Channel Points for watching the channel
 - other channel-specific benefits.
 
+Subscriptions continue and are charged automatically each month unless they are cancelled. An exception is the Prime Sub which needs to be manually activated each month on the channel where you choose to use it.
+
 ### Prerequisites
-Make sure you have a Twitch account and are logged in to subscribe to channels. Subcribing also requires either a legit payment method or an Amazon Prime account.
+Make sure you have a Twitch account and are logged in. Subcribing also requires either a legit payment method or an Amazon Prime account.
 ### Steps
 1. Sign up or log in with your Twitch account by clicking the icon on the top right of the website. Follow the instructions to create your account or log in.
 2. Open a channel that you are interested in subscribing to.
@@ -64,8 +66,9 @@ Make sure you have a Twitch account and are logged in to subscribe to channels. 
 - Click "subscribe" to begin your subscription with the default monthly fee.
 - Click "Go above and beyond" if you would like to support the channel with a higher monthly fee.
 - Click "Save by subscribing for longer" if you would like to pay for several months at once.
+- If you have an Amazon Prime subscription, you can select "Use Prime Sub" to subscribe to one channel each month at no added cost.
 5.
-6. To manage your subscriptions or to unsubscribe, click your profile icon in the top right corner and click "Subscriptions".
+6. To manage your subscriptions or to unsubscribe, click your profile icon in the top right corner and click "Subscriptions". 
 ### Result
 Congrats! You now know how to subscribe to a channel.
 
