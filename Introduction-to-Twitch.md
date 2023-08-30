@@ -1,7 +1,7 @@
 # Table of Contents
 1. [Concept: What is Twitch?](#what-is-twitch)
-2. [Task 1: How to discover channels on Twitch](#how-to-discover-channels-on-twitch)
-3. [Task 2: How to follow and subscribe to channels](#how-to-follow-and-subscribe-to-channels)
+2. [How to discover channels on Twitch](#how-to-discover-channels-on-twitch)
+3. [How to follow and subscribe to channels](#how-to-follow-and-subscribe-to-channels)
 
 ### What is Twitch?
 Here you find information about the basic features of the live streaming platform [Twitch](https://www.twitch.tv/).
