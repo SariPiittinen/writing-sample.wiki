@@ -8,7 +8,7 @@
    - [Gifting a specific viewer](#gifting-a-specific-viewer)
 
 ## What is Twitch?
-[Twitch](https://www.twitch.tv/) is a website used for live streaming different types of content. Some of the information here may be incompatible with the Twitch mobile app. _Content may be incorrect or outdated as of September 1st, 2023_.
+[Twitch](https://www.twitch.tv/) is a website used for live streaming different types of content. Information here may be incompatible with the Twitch mobile app. _Content may be incorrect or outdated as of September 1st, 2023_.
 ### What can you do on Twitch?
 Twitch allows you to:
 - Watch, follow and subscribe to channels (live streams)
@@ -16,7 +16,7 @@ Twitch allows you to:
 
 The different types of content include, for example, gameplay, music, and art.
 
-This guide was created to help you get started with finding channels and communities based on your interests and supporting streamers.
+This guide was created to help you get started with supporting streamers and finding channels and communities based on your interests.
 
 ## How to discover channels
 ### Summary
