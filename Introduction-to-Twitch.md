@@ -116,7 +116,7 @@ That's it! The gift sub(s) will go to random viewers of the channel.
 1. Click the "Gift a sub" option next to the "Subscribe" button.
 2. Click the "Gift a specific viewer" option.
 3. Search for the recipient by entering their name in the search box. You can also choose the number of months to gift.
-4. Alternatively, you can also gift a specific viewer by right-clicking their username in chat and clicking "Gift a Sub".
+4. Alternatively, you can also gift a specific viewer by right-clicking their username in chat. This opens a small window with the user's information and givs you the option to "Gift a Sub".
 5. Select "Gift Anonymously" if you would like to remain anonymous.
 
 There you go! The viewer you selected will receive the gift subscription.
