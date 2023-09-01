@@ -43,7 +43,7 @@ Congrats! You can now discover interesting channels to watch in a variety of way
 
 ## How to follow channels
 ### Summary
-Following a channel adds it to your list of followed channels in the website's left-hand bar and allows you to know when a stream is live. You may also activate email notifications for this. Following channels is free.
+Here you find out how to follow your favourite channels. Following a channel adds it to your list of followed channels in the website's left-hand bar and allows you to easily know when a stream is live. Following channels is free. 
 ### Prerequisites
 Make sure you have a Twitch account and are logged in and connected to the internet.
 ### Steps
@@ -62,7 +62,7 @@ Now you can follow interesting channels and will know when your favourite stream
 
 ## How to subscribe to channels
 ### Summary
-Subscription is a way of supporting a channel on Twitch for a monthly fee. The streamer receives a portion of each subscription. 
+In this topic, you learn how to subscribe to a Twitch channel. Subscription is a way of supporting a channel on Twitch monetarily for a monthly fee. The streamer receives a portion of each subscription. 
 
 Subscribing to a channel gives you:
 - Ad-free viewing of the channel
@@ -74,7 +74,7 @@ Subscribing to a channel gives you:
 Subscriptions continue and are charged automatically each month unless they are cancelled. An exception is the Prime Sub which is linked to an Amazon Prime subscription: as long as you have Amazon Prime, you can also subscribe to one Twitch channel at no additional cost each month. You need to manually reactivate the Prime Sub each month on the Twitch channel of your choice.
 
 ### Prerequisites
-Make sure you have a Twitch account and are logged in and connected to the internet. Check that you have either a legit payment method or an Amazon Prime account to subscribe.
+Make sure you have a Twitch account and are logged in and connected to the internet. Check that you have either a valid payment method or an Amazon Prime account available.
 ### Steps
 1. Open a channel that you are interested in subscribing to.
 2. Click the "Subscribe" or "Resubscribe" option under the stream.
@@ -101,9 +101,9 @@ Congrats! You now know how to both subscribe and unsubscribe to a Twitch channel
 
 ## How to gift subscriptions
 ### Summary
-A channel can also be supported by gifting subscriptions to other viewers. These subscriptions aren't automatically renewed, but give the recipient access to the same benefits as a regular subscriber for the gifted period. Here you find a few different ways of doing this.
+Here you can learn different ways to gift subscriptions to other viewers, which also monetarily supports the channel. These subscriptions aren't automatically renewed, but give the recipient access to the same benefits as a regular subscriber for the gifted period.
 ### Prerequisites
-Make sure you have a Twitch account and are logged in and connected to the internet. Check that you have a legit payment method.
+Make sure you have a Twitch account and are logged in and connected to the internet. Check that you have a valid payment method available.
 ### Gifting random viewers
 1. Click the "Gift a sub" option next to the "Subscribe" button.
 
@@ -128,6 +128,7 @@ That's it! The gift sub(s) will go to random viewers of the channel.
 Alternatively,
 1. Gift a specific viewer by right-clicking their username in chat. This opens a small window with the user's information.
 2. Click "Gift a Sub" and complete the purchase.
+
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/Gifting%20via%20chat.jpg?raw=true)
 
 Remember to select "Gift Anonymously" if you would like to remain anonymous.
