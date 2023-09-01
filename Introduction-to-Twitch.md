@@ -4,6 +4,8 @@
 3. [How to follow channels](#how-to-follow-channels)
 4. [How to subscribe to channels](#how-to-subscribe-to-channels)
 5. [How to gift subscriptions](#how-to-gift-subscriptions)
+   - [Gifting random viewers](#gifting-random-viewers)
+   - [Gifting a specific viewer](#gifting-a-specific-viewer)
 
 ## What is Twitch?
 [Twitch](https://www.twitch.tv/) is a website used for live streaming different types of content. Some of the information here may be incompatible with the Twitch mobile app. _Content may be incorrect or outdated as of September 1st, 2023_.
@@ -109,9 +111,11 @@ Make sure you have a Twitch account and are logged in and connected to the inter
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/Gift%20a%20sub.jpg?raw=true)
 
-2. Select a theme for your gift and the number of gift subs. Click the correct price to complete the purchase.
+2. Select a theme for your gift and the number of gift subs. 
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/Gift%20to%20the%20community.jpg?raw=true)
+
+3. Click the correct price and complete the purchase.
 
 That's it! The gift sub(s) will go to random viewers of the channel.
 
