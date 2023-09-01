@@ -6,7 +6,7 @@
 5. [How to gift subscriptions](#how-to-gift-subscriptions)
 
 ## What is Twitch?
-[Twitch](https://www.twitch.tv/) is a website used for live streaming different types of content. There is a mobile app by the same name, but this guide is for the website platform. _Content may be incorrect or outdated as of September 1st, 2023_.
+[Twitch](https://www.twitch.tv/) is a website used for live streaming different types of content. Some of the information here may be incompatible with the Twitch mobile app. _Content may be incorrect or outdated as of September 1st, 2023_.
 ### What can you do on Twitch?
 Twitch allows you to:
 - Watch, follow and subscribe to channels (live streams)
@@ -93,7 +93,7 @@ Make sure you have a Twitch account and are logged in and connected to the inter
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/How%20to%20access%20subscriptions.jpg?raw=true)
 
-5. Click the gear icon and "Don't renew subscription" to unsubscribe to a channel.
+5. Click the gear icon and "Don't Renew Subscription" to unsubscribe to a channel.
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/How%20to%20unsub.jpg?raw=true)
 
