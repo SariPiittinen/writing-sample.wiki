@@ -102,7 +102,7 @@ Congrats! You now know how to both subscribe and unsubscribe to a Twitch channel
 
 ## How to gift subscriptions
 ### Summary
-A channel can also be supported by gifting subscriptions to other viewers. These subscriptions aren't automatically renewed, but give the recipient access to the same benefits as a regular subscriber for the duration. Here you find a few different ways of doing this.
+A channel can also be supported by gifting subscriptions to other viewers. These subscriptions aren't automatically renewed, but give the recipient access to the same benefits as a regular subscriber for the gifted period. Here you find a few different ways of doing this.
 ### Prerequisites
 Make sure you have a Twitch account and are logged in and connected to the internet. Check that you have a legit payment method.
 ### Gifting random viewers
@@ -113,9 +113,9 @@ Make sure you have a Twitch account and are logged in and connected to the inter
 That's it! The gift sub(s) will go to random viewers of the channel.
 
 ### Gifting a specific viewer
-1. Click the "Gift a sub" option next to the "Subscribe" button.
+1. Click the "Gift a Sub" option next to the "Subscribe" button.
 2. Click the "Gift a specific viewer" option.
-3. Search for the recipient by entering their name in the search box. You can also choose the number of months to gift.
+3. Search for the recipient by entering their name in the search field. You can also choose the number of months to gift.
 4. Alternatively, you can also gift a specific viewer by right-clicking their username in chat. This opens a small window with the user's information and givs you the option to "Gift a Sub".
 5. Select "Gift Anonymously" if you would like to remain anonymous.
 
