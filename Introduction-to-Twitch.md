@@ -16,7 +16,7 @@ Twitch allows you to:
 
 The different types of content include, for example, gameplay, music, and art.
 
-You can use Twitch to watch content and find communities based on your interests. You can also live stream your own content. 
+This guide was created to help you get started with finding channels and communities based on your interests and supporting streamers.
 
 ## How to discover channels
 ### Summary
@@ -29,7 +29,7 @@ Make sure you are connected to the internet. You don't need an account to watch 
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/Recommendations.jpg?raw=true)
 
-3. Click "Browse" to find categories with similar content. The gameplay categories are based on game titles. Other categories include, for example, Music, IRL, Just Chatting, Art, or Animals, Aquariums, and Zoos.
+3. Click "Browse" to find categories with specific type of content. The gameplay categories are based on game titles. Other categories include, for example, Music, IRL, Just Chatting, Art, or Animals, Aquariums, and Zoos.
 
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/Browse%20icon.jpg?raw=true)
