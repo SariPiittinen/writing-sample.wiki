@@ -56,7 +56,7 @@ Make sure you have a Twitch account and are logged in and connected to the inter
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/Follow%20icon.jpg?raw=true)
 
-4. To unfollow a channel, click the heart icon under the stream.
+4. Changed your mind? To unfollow a channel, click the heart icon under the stream.
 
 Now you can follow interesting channels and will know when your favourite streamers are live!
 
