@@ -3,6 +3,7 @@
 2. [How to discover channels](#how-to-discover-channels)
 3. [How to follow channels](#how-to-follow-channels)
 4. [How to subscribe to channels](#how-to-subscribe-to-channels)
+   - [Unsubscribing](#unsubscribing)
 5. [How to gift subscriptions](#how-to-gift-subscriptions)
    - [Gifting random viewers](#gifting-random-viewers)
    - [Gifting a specific viewer](#gifting-a-specific-viewer)
@@ -88,11 +89,13 @@ Make sure you have a Twitch account and are logged in and connected to the inter
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/Subscription%20options.jpg?raw=true)
 
-4. To manage your subscriptions or to unsubscribe, click your profile icon in the top right corner and click "Subscriptions". 
+### Unsubscribing
+
+1. To manage your subscriptions or to unsubscribe, click your profile icon in the top right corner and click "Subscriptions". 
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/How%20to%20access%20subscriptions.jpg?raw=true)
 
-5. Click the gear icon and "Don't Renew Subscription" to unsubscribe to a channel.
+2. Click the gear icon and "Don't Renew Subscription" to unsubscribe to a channel.
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/How%20to%20unsub.jpg?raw=true)
 
