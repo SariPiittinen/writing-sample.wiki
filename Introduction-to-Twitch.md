@@ -106,17 +106,31 @@ A channel can also be supported by gifting subscriptions to other viewers. These
 Make sure you have a Twitch account and are logged in and connected to the internet. Check that you have a legit payment method.
 ### Gifting random viewers
 1. Click the "Gift a sub" option next to the "Subscribe" button.
+
+![](https://github.com/SariPiittinen/writing-sample/blob/main/Gift%20a%20sub.jpg?raw=true)
+
 2. Select a theme for your gift and the number of gift subs. Click the correct price to complete the purchase.
-3. Select "Gift Anonymously" if you would like to remain anonymous.
+
+![](https://github.com/SariPiittinen/writing-sample/blob/main/Gift%20to%20the%20community.jpg?raw=true)
 
 That's it! The gift sub(s) will go to random viewers of the channel.
 
 ### Gifting a specific viewer
 1. Click the "Gift a Sub" option next to the "Subscribe" button.
 2. Click the "Gift a specific viewer" option.
+
+![](https://github.com/SariPiittinen/writing-sample/blob/main/Gift%20specific%20viewer.jpg?raw=true)
+
 3. Search for the recipient by entering their name in the search field. You can also choose the number of months to gift.
-4. Alternatively, you can also gift a specific viewer by right-clicking their username in chat. This opens a small window with the user's information and givs you the option to "Gift a Sub".
-5. Select "Gift Anonymously" if you would like to remain anonymous.
+
+![](https://github.com/SariPiittinen/writing-sample/blob/main/Choose%20a%20recipient.jpg?raw=true)
+
+Alternatively,
+1. Gift a specific viewer by right-clicking their username in chat. This opens a small window with the user's information.
+2. Click "Gift a Sub" and complete the purchase.
+![](https://github.com/SariPiittinen/writing-sample/blob/main/Gifting%20via%20chat.jpg?raw=true)
+
+Remember to select "Gift Anonymously" if you would like to remain anonymous.
 
 There you go! The viewer you selected will receive the gift subscription.
 
