@@ -23,7 +23,7 @@ Here you find out how to discover channels (live streams) to watch on Twitch bas
 Make sure you are connected to the internet. You don't need an account to watch Twitch channels. However, you need to be logged in to receive personalized recommendations.
 ### Steps
 1. Open the front page of Twitch.
-2. Browse recommended channels (a) on the left-hand side column or (b) on the front page. These may be influenced by your geographical location.
+2. Browse recommended channels (a) on the left-hand side column or (b) on the front page. These may be influenced by your location.
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/Recommendations.jpg?raw=true)
 
