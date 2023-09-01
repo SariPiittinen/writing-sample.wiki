@@ -76,13 +76,12 @@ Subscriptions continue and are charged automatically each month unless they are 
 ### Prerequisites
 Make sure you have a Twitch account and are logged in and connected to the internet. Check that you have either a legit payment method or an Amazon Prime account to subscribe.
 ### Steps
-1. Sign up or log in with your Twitch account by clicking the icon on the top right of the website. Follow the instructions to create your account or log in.
-2. Open a channel that you are interested in subscribing to.
-3. Click the "Subscribe" or "Resubscribe" option under the stream.
+1. Open a channel that you are interested in subscribing to.
+2. Click the "Subscribe" or "Resubscribe" option under the stream.
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/Subscribe%20icon.jpg?raw=true)
 
-4. Select the option you are interested in:
+3. Select the option you are interested in:
 - Click "Subscribe" to begin your subscription with the default monthly fee. The fee and currency will depend on your location.
 - Click "Go above and beyond" if you would like to support the channel with a higher monthly fee.
 - Click "Save by subscribing for longer" if you would like to pay for several months at once.
@@ -90,11 +89,11 @@ Make sure you have a Twitch account and are logged in and connected to the inter
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/Subscription%20options.jpg?raw=true)
 
-5. To manage your subscriptions or to unsubscribe, click your profile icon in the top right corner and click "Subscriptions". 
+4. To manage your subscriptions or to unsubscribe, click your profile icon in the top right corner and click "Subscriptions". 
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/How%20to%20access%20subscriptions.jpg?raw=true)
 
-6. Click the gear icon and "Don't renew subscription" to unsubscribe to a channel.
+5. Click the gear icon and "Don't renew subscription" to unsubscribe to a channel.
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/How%20to%20unsub.jpg?raw=true)
 
