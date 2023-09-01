@@ -19,7 +19,6 @@ The different types of content include, for example, gameplay, music, and art.
 This guide was created to help you get started with supporting streamers and finding channels and communities based on your interests.
 
 ## How to discover channels
-### Summary
 Here you find out how to discover channels (live streams) to watch on Twitch based on your interests.
 ### Prerequisites
 Make sure you are connected to the internet. You don't need an account to watch Twitch channels. However, you need to be logged in to receive personalized recommendations.
@@ -44,7 +43,6 @@ Make sure you are connected to the internet. You don't need an account to watch 
 Congrats! You can now discover interesting channels to watch in a variety of ways.
 
 ## How to follow channels
-### Summary
 Here you find out how to follow your favourite channels. Following a channel adds it to your list of followed channels in the website's left-hand bar and allows you to easily know when a stream is live. Following channels is free. 
 ### Prerequisites
 Make sure you have a Twitch account and are logged in and connected to the internet.
@@ -63,7 +61,6 @@ Make sure you have a Twitch account and are logged in and connected to the inter
 Now you can follow interesting channels and will know when your favourite streamers are live!
 
 ## How to subscribe to channels
-### Summary
 In this topic, you learn how to subscribe to a Twitch channel. Subscription is a way of supporting a channel on Twitch monetarily for a monthly fee. The streamer receives a portion of each subscription. 
 
 Subscribing to a channel gives you:
@@ -102,7 +99,6 @@ Make sure you have a Twitch account and are logged in and connected to the inter
 Congrats! You now know how to both subscribe and unsubscribe to a Twitch channel.
 
 ## How to gift subscriptions
-### Summary
 Here you can learn different ways to gift subscriptions to other viewers, which also monetarily supports the channel. These subscriptions aren't automatically renewed, but give the recipient access to the same benefits as a regular subscriber for the gifted period.
 ### Prerequisites
 Make sure you have a Twitch account and are logged in and connected to the internet. Check that you have a valid payment method available.
