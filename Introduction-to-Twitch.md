@@ -130,7 +130,7 @@ That's it! The gift sub(s) will go to random viewers of the channel.
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/Choose%20a%20recipient2.jpg?raw=true)
 
 Alternatively,
-1. Gift a specific viewer by right-clicking their username in chat. This opens a small window with the user's information.
+1. Gift a specific viewer by left-clicking their username in chat. This opens a small window with the user's information.
 2. Click "Gift a Sub" and complete the purchase.
 
 ![](https://github.com/SariPiittinen/writing-sample/blob/main/Gifting%20via%20chat.jpg?raw=true)
