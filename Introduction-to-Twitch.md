@@ -123,7 +123,7 @@ That's it! The gift sub(s) will go to random viewers of the channel.
 
 3. Search for the recipient by entering their name in the search field. You can also choose the number of months to gift.
 
-![](https://github.com/SariPiittinen/writing-sample/blob/main/Choose%20a%20recipient.jpg?raw=true)
+![](https://github.com/SariPiittinen/writing-sample/blob/main/Choose%20a%20recipient2.jpg?raw=true)
 
 Alternatively,
 1. Gift a specific viewer by right-clicking their username in chat. This opens a small window with the user's information.
