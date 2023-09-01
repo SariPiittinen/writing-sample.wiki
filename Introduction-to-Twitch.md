@@ -102,7 +102,7 @@ Congrats! You now know how to both subscribe and unsubscribe to a Twitch channel
 
 ## How to gift subscriptions
 ### Summary
-A channel can also be supported by gifting subscriptions to other viewers. These subscriptions are for one month and give the recipient access to the same benefits as a regular subscriber. Here you find a few different ways of doing this.
+A channel can also be supported by gifting subscriptions to other viewers. These subscriptions aren't automatically renewed, but give the recipient access to the same benefits as a regular subscriber for the duration. Here you find a few different ways of doing this.
 ### Prerequisites
 Make sure you have a Twitch account and are logged in and connected to the internet. Check that you have a legit payment method.
 ### Gifting random viewers
