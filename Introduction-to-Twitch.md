@@ -138,5 +138,5 @@ Remember to select "Gift Anonymously" if you would like to remain anonymous.
 
 There you go! The viewer you selected will receive the gift subscription.
 
-## Reference
-### Summary
+## Summary
+Twitch is a vivid community
