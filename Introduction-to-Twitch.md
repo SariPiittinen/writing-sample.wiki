@@ -73,8 +73,10 @@ Subscribing to a channel gives you:
 - Other channel-specific benefits.
 
 There are two ways to subscribe:
+
 a. Complete the subscription purchase for a monthly fee
   - Subscriptions are charged automatically each month unless they are cancelled 
+
 b. Use a Prime Sub as a benefit of an Amazon Prime subscription
   - You need to manually reactivate the subscription each month on the channel of your choice
 
@@ -144,4 +146,4 @@ Remember to select "Gift Anonymously" if you would like to remain anonymous.
 The viewer you selected will receive the gift subscription.
 
 ## Summary
-As of 2023, Twitch has 31 million daily active users and 103,000 active channels at any given time. ([DemandSage](https://www.demandsage.com/twitch-users/)) This guide shows you how to begin exploring the content and support the streamers that you like.
+As of 2023, Twitch has 31 million daily active users and 103,000 active channels at any given time. ([DemandSage](https://www.demandsage.com/twitch-users/)) There are many channels for you to discover and enjoy!
