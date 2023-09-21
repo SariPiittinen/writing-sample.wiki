@@ -146,4 +146,4 @@ Remember to select "Gift Anonymously" if you would like to remain anonymous.
 The viewer you selected will receive the gift subscription.
 
 ## Summary
-As of 2023, Twitch has 31 million daily active users and 103,000 active channels at any given time. ([DemandSage](https://www.demandsage.com/twitch-users/)) There are many channels for you to discover and enjoy!
+As of 2023, Twitch has 31 million daily active users and 103,000 active channels at any given time. ([DemandSage](https://www.demandsage.com/twitch-users/)) This page has shown you how to discover and support its many channels.
