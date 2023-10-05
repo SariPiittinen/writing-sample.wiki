@@ -87,6 +87,8 @@ GET https://www.consumerfinance.gov/data-research/consumer-complaints/search/
 
 |Header Name|Description|Required|Values|
 |-----------|-----------|--------|------|
+|Bearer|Access token.|Required|See Authorization section|
+|Accept|The format of the returned data.|Optional|application/json|
 
 ### Sample Request
 
@@ -96,24 +98,24 @@ GET https://www.consumerfinance.gov/data-research/consumer-complaints/search/?da
 
 |Element|Description|Type|Notes|
 |-------|-----------|----|-----|
-|date_received||||
-|product|The product and sub-product identified in the complaint.|string|Valid values: "Credit reporting, credit repair services, or other personal consumer reports", "Debt collection", "Checking or savings account", "Credit card or prepaid card", "Credit card", "Mortgage", "Money transfer, virtual currency, or money service", "Vehicle loan or lease", "Student loan", "Payday loan, title loan, or personal loan", "Payday loan, title loan, personal loan, or advance loan", "Prepaid card", "Debt or credit management".|
-|sub_product||||
-|issue| The issue and subissue identified in the complaint.|string|Valid values: See Issue section.|
-|sub_issue||||
-|complaint_what_happened||||
-|company_public_response||||
-|company||||
-|state||||
-|zip_code||||
-|tags||||
-|consumer_consent_provided||||
-|submitted_via||||
-|date_sent_to_company||||
-|company_response||||
+|date_received|The date when the complaint was received.|string|Format is YYYY-MM-DD.|
+|product|The product the consumer identified in the complaint.|string|Valid values: "Credit reporting, credit repair services, or other personal consumer reports", "Debt collection", "Checking or savings account", "Credit card or prepaid card", "Credit card", "Mortgage", "Money transfer, virtual currency, or money service", "Vehicle loan or lease", "Student loan", "Payday loan, title loan, or personal loan", "Payday loan, title loan, personal loan, or advance loan", "Prepaid card", "Debt or credit management".|
+|sub_product|The sub-product the consumer identified in the complaint.|string|Valid values:|
+|issue|The issue the consumer identified in the complaint.|string|Valid values: See Issue section.|
+|sub_issue|The sub-issue the consumer identified in the complaint.|string||
+|complaint_what_happened|The consumer's narrative of what happened.|string||
+|company_public_response|How the company publically responded to the complaint.|string||
+|company|The company that the complaint is about.|string||
+|state|The state provided by the consumer.|string|EDIT THIS|
+|zip_code|The ZIP code provided by the consumer.|integer||
+|tags|Tags for identifying complaints submitted by or on behalf of consumers.|string||
+|consumer_consent_provided|Whether the consumer's consent was provided for publishing the narrative.|string||
+|submitted_via|How the complaint was submitted.|string||
+|date_sent_to_company|The date when the complaint was set to the company.|string|Format is YYYY-MM-DD.|
+|company_response|The company's response to the complaint.|string||
 |timely|Whether the company gave a timely response.|Boolean||
-|consumer_disputed||||
-|complaint_id||||
+|consumer_disputed|Whether the consumer disputed the response.|string||
+|complaint_id|The ID of the complaint.|integer||
 
 **Notes:**
 
