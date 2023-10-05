@@ -25,6 +25,7 @@ Customer complaints: This documentation shows my ability to document API REST da
 
 Pokedex: I initially thought I was working on a Pokedex for a traditional Pokemon game, and then discovered it was for Pokemon GO instead. This means that the JSON content included some features I was unfamiliar with, and the documentation required much more googling and searching than I had anticipated. There are still some elements I would have to verify from the dev team, and these are marked in the Notes section.
 
+Customer complaints: Some comments on challenges are written with _italic text_ in a Notes section.
 
 # JSON Documentation for a Pokemon Go Pokedex
 
@@ -100,21 +101,21 @@ GET https://www.consumerfinance.gov/data-research/consumer-complaints/search/?da
 |-------|-----------|----|-----|
 |date_received|The date when the complaint was received.|string|Format is YYYY-MM-DD.|
 |product|The product the consumer identified in the complaint.|string|Valid values: "Credit reporting, credit repair services, or other personal consumer reports", "Debt collection", "Checking or savings account", "Credit card or prepaid card", "Credit card", "Mortgage", "Money transfer, virtual currency, or money service", "Vehicle loan or lease", "Student loan", "Payday loan, title loan, or personal loan", "Payday loan, title loan, personal loan, or advance loan", "Prepaid card", "Debt or credit management".|
-|sub_product|The sub-product the consumer identified in the complaint.|string|Valid values:|
+|sub_product|The sub-product the consumer identified in the complaint.|string|Valid values: "Credit reporting, credit repair services, or other personal consumer reports", "Debt collection", "Checking or savings account", "Credit card or prepaid card", "Credit card", "Mortgage", "Money transfer, virtual currency, or money service", "Vehicle loan or lease", "Student loan", "Payday loan, title loan, or personal loan", "Payday loan, title loan, personal loan, or advance loan", "Prepaid card", "Debt or credit management".|
 |issue|The issue the consumer identified in the complaint.|string|Valid values: See Issue section.|
-|sub_issue|The sub-issue the consumer identified in the complaint.|string||
+|sub_issue|The sub-issue the consumer identified in the complaint.|string|Valid values: See Issue section.|
 |complaint_what_happened|The consumer's narrative of what happened.|string||
-|company_public_response|How the company publically responded to the complaint.|string||
+|company_public_response|How the company publically responded to the complaint.|string|Valid values: "Company has responded to the consumer and the CFPB and chooses not to provide a public response", "Company believes it acted appropriately as authorized by contract or law", "Company believes the complaint provided an opportunity to answer consumer's questions", "Company disputes the facts presented in the complaint", "Company believes the complaint is the result of a misunderstanding", "Company believes complaint caused principally by actions of third party outside the control or direction of the company", "Company believes complaint is the result of an isolated error", "Company believes complaint represents an opportunity for improvement to better serve consumers", "Company can't verify or dispute the facts in the complaint"|
 |company|The company that the complaint is about.|string||
-|state|The state provided by the consumer.|string|EDIT THIS|
+|state|The state provided by the consumer.|string|Format is two-letter state abbreviation|
 |zip_code|The ZIP code provided by the consumer.|integer||
-|tags|Tags for identifying complaints submitted by or on behalf of consumers.|string||
-|consumer_consent_provided|Whether the consumer's consent was provided for publishing the narrative.|string||
-|submitted_via|How the complaint was submitted.|string||
+|tags|Tags for identifying complaints submitted by or on behalf of consumers.|string|Valid values: "Servicemember", "Older American", "Older American, Servicemember"|
+|consumer_consent_provided|Whether the consumer's consent was provided for publishing the narrative.|string|Valid values: "Consent not provided", "Consent provided", "Other", "N/A", "Consent withdrawn"|
+|submitted_via|How the complaint was submitted.|string|Valid values: "Web", "Phone", "Web referral", "Referral", "Postal mail", "Fax", "Email"|
 |date_sent_to_company|The date when the complaint was set to the company.|string|Format is YYYY-MM-DD.|
-|company_response|The company's response to the complaint.|string||
+|company_response|The company's response to the complaint.|string|Valid values: "In progress", "Closed with explanation", "Closed with non-monetary relief", "Closed with monetary relief", "Untimely response", "Closed without relief", "Closed with relief", "Closed"|
 |timely|Whether the company gave a timely response.|Boolean||
-|consumer_disputed|Whether the consumer disputed the response.|string||
+|consumer_disputed|Whether the consumer disputed the response.|string|Valid values: "Yes", "No", "N/A"|
 |complaint_id|The ID of the complaint.|integer||
 
 **Notes:**
@@ -152,5 +153,12 @@ The following table lists the returned HTTP status codes.
 
 |Code|Description|Notes|
 |----|-----------|-----|
+|200|OK|Complaints were successfully returned.|
+|401|Unauthorized|Access token is invalid.|
+|404|Not Found|The complaint ID is not valid.|
+
+**Notes:**
+
+_This information was not available to me, so I used some common error codes for the documentation sample._
 
 # Summary
