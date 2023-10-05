@@ -5,7 +5,7 @@ Welcome to my API documentation samples!
    - [What are the goals of the document?](#What-are-the-goals-of-the-document)
    - [What challenges did I face?](#What-challenges-did-I-face)
 2. [JSON Documentation for a Pokemon Go Pokedex](#JSON-Documentation-for-a-Pokemon-Go-Pokedex)
-3. [API Documentation](#API-Documentation)
+3. [API REST Documentation](#API-REST-Documentation)
 4. [Summary](#Summary)
 
 # What are the goals of the document?
@@ -45,6 +45,6 @@ Represents a Pokemon's entry in a Pokedex for Pokemon GO.
 
 "Verify" means that the specific meaning of an element is unclear and I would ask the dev team to verify it. Particularly, the difference between elements "spawn_chance" and "avg_spawns" is unclear.
 
-# API Documentation
+# API REST Documentation
 
 # Summary
