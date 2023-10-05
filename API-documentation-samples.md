@@ -3,14 +3,18 @@ Welcome to my API documentation samples!
 # Table of Contents
 1. [Introduction](#Introduction)
    - [What are the goals of the document?](#What-are-the-goals-of-the-document)
-   - [Why this document?](#Why-this-document)
    - [What challenges did I face?](#What-challenges-did-I-face)
 2. [JSON Documentation for a Pokemon Go Pokedex](#JSON-Documentation-for-a-Pokemon-Go-Pokedex)
 3. [API Documentation](#API-Documentation)
 4. [Summary](#Summary)
 
 # What are the goals of the document?
+
+Pokedex: This documentation aims to show my ability to document raw json data into a table. The data was discovered [here](https://github.com/jdorfman/awesome-json-datasets#gaming).
+
 # What challenges did I face?
+
+Pokedex: I initially thought I was working on a Pokedex for a traditional Pokemon game, and then discovered it was for Pokemon GO instead. This means that the JSON content included some features I was unfamiliar with, and the documentation required much more googling and searching than I had anticipated. There are still some elements I would have to verify from the dev team, and these are marked in the Notes section.
 
 
 # JSON Documentation for a Pokemon Go Pokedex
@@ -32,7 +36,7 @@ Represents a Pokemon's entry in a Pokedex for Pokemon GO.
 | |egg|The distance the player needs to walk for the Pokemon's egg to hatch|string|In kilometers|
 | |spawn_chance|The chance rate for the Pokemon to spawn|float||
 | |avg_spawns|Average spawn rate for the Pokemon|integer|Verify|
-| |spawn_time|For how long the Pokemon spawns at a spawn point|string|Format is MM:SS|
+| |spawn_time|For how long the Pokemon spawns at a spawn point, in minutes|string|Format is MM:SS|
 | |multipliers|Multiplier for scaling the attributes of a Pokemon during an evolution|array of float values|Verify|
 | |weaknesses|The Pokemon's elemental weaknesses|array of type values|Can have these values: "Bug", "Dragon", "Electric", "Fighting", "Fire", "Flying", "Ghost", "Grass", "Ground", "Ice", "Normal", "Poison", "Psychic", "Rock", "Water"|
 | |next_evolution|The Pokemon's next evolutions|array of pokemon objects||
