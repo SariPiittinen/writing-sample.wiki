@@ -71,21 +71,17 @@ GET https://www.consumerfinance.gov/data-research/consumer-complaints/search/
 |date_received_max|The most recent date of the returned data.|string|Optional|Format is YYYY-MM-DD. Default is today's date.|
 |date_received_min|The earliest date of the returned data.|string|Optional|Format is YYYY-MM-DD. Default is earliest date recorded.|
 |page|The number of the returned page.|integer|Optional|Default is 1.|
-|product|The product and sub-product identified in the complaint.|string|Optional|Valid values: "Credit reporting, credit repair services, or other personal consumer reports", "Debt collection", "Checking or savings account", "Credit card or prepaid card", "Credit card", "Mortgage", "Money transfer, virtual currency, or money service", "Vehicle loan or lease", "Student loan", "Payday loan, title loan, or personal loan", "Payday loan, title loan, personal loan, or advance loan", "Prepaid card", "Debt or credit management". Default is none.|
-|issue| The issue and subissue identified in the complaint.|string|Optional|Valid values: See Issue section. Default is none.|
-|searchField|The search fields included in the returned data.|string|Optional|Requires a valid State, ZIP code or Company name. Default is all fields.|
-|size|The number of results returned on a page.|integer|Optional|Default is 10 results.|
-|sort|The order in which results are returned.|string|Optional|Valid values: created_date_desc, created_date_asc, relevance_desc, relevance_asc. Default is relevance_desc.|
+|searchField|The search fields included in the returned data.|string|Optional|Default is all fields.|
+|size|The number of complaints returned on a page.|integer|Optional|Default is 10 results.|
+|sort|The order in which complaints are returned.|string|Optional|Valid values: created_date_desc, created_date_asc, relevance_desc, relevance_asc. Default is relevance_desc.|
 |tab|The method selected for how data is shown.|string|Optional|Valid values: Trends, List, Map. Default is Trends.|
-|timely|Whether the company gave a timely response.|Boolean|Optional|Default is none.|
+
 
 **Notes:**
 - **created_date_desc** returns the most recent complaints to the earliest.
 - **created_date_asc** returns the earliest complaints to the most recent.
 - **relevance_desc** returns the most relevant complaints to the least relevant.
 - **relevance_asc** returns the least relevant complaints to the most relevant.
-
-_The Issue section is not included here due to space. It would have 90 valid values._
 
 ### Headers
 
@@ -100,6 +96,28 @@ GET https://www.consumerfinance.gov/data-research/consumer-complaints/search/?da
 
 |Element|Description|Type|Notes|
 |-------|-----------|----|-----|
+|date_received||||
+|product|The product and sub-product identified in the complaint.|string|Valid values: "Credit reporting, credit repair services, or other personal consumer reports", "Debt collection", "Checking or savings account", "Credit card or prepaid card", "Credit card", "Mortgage", "Money transfer, virtual currency, or money service", "Vehicle loan or lease", "Student loan", "Payday loan, title loan, or personal loan", "Payday loan, title loan, personal loan, or advance loan", "Prepaid card", "Debt or credit management".|
+|sub_product||||
+|issue| The issue and subissue identified in the complaint.|string|Valid values: See Issue section.|
+|sub_issue||||
+|complaint_what_happened||||
+|company_public_response||||
+|company||||
+|state||||
+|zip_code||||
+|tags||||
+|consumer_consent_provided||||
+|submitted_via||||
+|date_sent_to_company||||
+|company_response||||
+|timely|Whether the company gave a timely response.|Boolean||
+|consumer_disputed||||
+|complaint_id||||
+
+**Notes:**
+
+_The Issue section is not included here due to space. It would have 90 valid values._
 
 ### Sample response
 
