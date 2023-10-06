@@ -6,6 +6,7 @@ Welcome to my game dialogue sample!
 2. [Game context](#Game-context)
 3. [Game dialogue document without dialogue options](#Game-dialogue-document-without-dialogue-options)
 4. [Game dialogue document with dialogue options](#Game-dialogue-document-with-dialogue-options)
+5. [Summary](#Summary)
 
 ## Introduction
 
@@ -53,3 +54,7 @@ There is also a copy of the game dialogue in [Google Sheets](https://docs.google
 ## Game dialogue document with dialogue options
 
 ![Screenshot of a dialogue structure](https://github.com/SariPiittinen/writing-sample/blob/46160762190ef6ae0f46bfcfa62f34c3df079cc0/Game%20dialogue%20structure.png)
+
+## Summary
+
+This section has included two different types of dialogue samples based on the same scene of a fictional game. Their documentation and concrete implementation are different based on whether the game has dialogue options for the player or not.
