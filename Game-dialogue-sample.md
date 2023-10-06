@@ -1,0 +1,55 @@
+Welcome to my game dialogue sample!
+
+# Table of Contents
+
+1. [Introduction](#Introduction)
+2. [Game context](#Game-context)
+3. [Game dialogue document without dialogue options](#Game-dialogue-document-without-dialogue-options)
+4. [Game dialogue document with dialogue options](#Game-dialogue-document-with-dialogue-options)
+
+## Introduction
+
+This section includes two different kinds of game dialogue samples. The dialogue is my own.
+
+### What are the goals of the document?
+
+First, this document aims to give context to the dialogue samples below (without giving too much information). It includes a description of a fictional game’s scene and direction notes for voice actors.
+
+Second, the dialogue sample includes two systematic summaries of dialogue within a scene:
+
+|Dialogue sample|Dialogue options|Documentation format|Implementation|Voice acting|
+|---------------|----------------|--------------------|--------------|------------|
+|1|No|Excel sheet|A cutscene, or the player progressing the narrative by pressing a key|Full voice acting for both characters|
+|2|Yes|Interactive SVG-file|Player has choices that affect the outcome and ideally long-term relationships with NPCs|Full voice acting only for the NPC (Logan)|
+
+### Why this document?
+It showcases my creativite writing skills as well as my ability to document game dialogue clearly, both with dialogue options and without.
+
+### What challenges did I face?
+Tackling a new genre and finding clear options for presenting the dialogue. Thinking of suitable examples for the types of voice needed.
+
+## Game context
+
+**Video game name:** The Lost Magi
+
+**Scene description:** The dialogue takes place outside, on a forest road where a team of four adventurers (Serafina, Logan, Rosa and Other) have recently finished fighting monsters. They pause upon hearing an army troop approaching.
+
+### Directions for voice actors
+
+Character: **Serafina**
+
+Direction notes: We need a X type voice for an optimistic, but hesitant character. (_Note: Direction notes only apply to the first dialogue sample_)
+
+Character: **Logan**
+
+Direction notes: We need a Y type voice to reflect a confident hero who needs to convince his team about their next move.
+
+## Game dialogue document without dialogue options
+
+![Screenshot of a game dialogue Excel sheet](https://github.com/SariPiittinen/writing-sample/blob/46160762190ef6ae0f46bfcfa62f34c3df079cc0/Game%20dialogue%20sample.png)
+
+There is also a copy of the game dialogue in [Google Sheets](https://docs.google.com/spreadsheets/d/1RlzRPGLXU3QkPkLh6Jil4c2PKNn-a-DKmJ3nOkxNR3E/edit?usp=sharing).
+
+## Game dialogue document with dialogue options
+
+![Screenshot of a dialogue structure](https://github.com/SariPiittinen/writing-sample/blob/46160762190ef6ae0f46bfcfa62f34c3df079cc0/Game%20dialogue%20structure.png)
