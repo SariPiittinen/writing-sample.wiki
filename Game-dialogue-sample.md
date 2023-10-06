@@ -20,7 +20,7 @@ Second, the dialogue sample includes two systematic summaries of dialogue within
 |Dialogue sample|Dialogue options|Documentation format|Implementation|Voice acting|
 |---------------|----------------|--------------------|--------------|------------|
 |1|No|Excel sheet|A cutscene, or the player progressing the narrative by pressing a key|Full voice acting for both characters|
-|2|Yes|Interactive SVG-file|Player has choices that affect the outcome and ideally long-term relationships with NPCs|Full voice acting only for the NPC (Logan)|
+|2|Yes|Interactive SVG-file|The player makes dialogue choices which affect relationships with NPCs|Full voice acting only for the NPC (Logan)|
 
 ### Why this document?
 It showcases my creativite writing skills as well as my ability to document game dialogue clearly, both with dialogue options and without.
@@ -36,13 +36,13 @@ Tackling a new genre and finding clear options for presenting the dialogue. Thin
 
 ### Directions for voice actors
 
-Character: **Serafina**
+Character: **Serafina** (_Note: Direction notes only apply to the first dialogue sample_)
 
-Direction notes: We need a X type voice for an optimistic, but hesitant character. (_Note: Direction notes only apply to the first dialogue sample_)
+Direction notes: We need a youthful female voice for an optimistic, but reserved and introverted character. 
 
 Character: **Logan**
 
-Direction notes: We need a Y type voice to reflect a confident hero who needs to convince his team about their next move.
+Direction notes: We need a Jon Snow of Game of Thrones type voice to reflect a confident hero who needs to convince his team about their next move.
 
 ## Game dialogue document without dialogue options
 
