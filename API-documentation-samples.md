@@ -119,7 +119,7 @@ GET https://www.consumerfinance.gov/data-research/consumer-complaints/search/?da
 |submitted_via|How the complaint was submitted.|string|Valid values: "Web", "Phone", "Web referral", "Referral", "Postal mail", "Fax", "Email"|
 |date_sent_to_company|The date when the complaint was set to the company.|string|Format is YYYY-MM-DD.|
 |company_response|The company's response to the complaint.|string|Valid values: "In progress", "Closed with explanation", "Closed with non-monetary relief", "Closed with monetary relief", "Untimely response", "Closed without relief", "Closed with relief", "Closed"|
-|timely|Whether the company gave a timely response.|Boolean||
+|timely|Whether the company gave a timely response.|string|Valid values: "Yes", "No", "N/A"|
 |consumer_disputed|Whether the consumer disputed the response.|string|Valid values: "Yes", "No", "N/A"|
 |complaint_id|The ID of the complaint.|integer||
 
