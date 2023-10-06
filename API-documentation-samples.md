@@ -25,7 +25,7 @@ Still to come: potentially a section for documenting XML data.
 
 # What challenges did I face?
 
-Pokedex: I initially thought I was working on a Pokedex for a classic Pokemon game (because of how the data was named at the source), and then discovered it was for Pokemon GO instead. This means that the JSON content included some elements that required much more googling and searching than I had anticipated to describe them correctly. There are still some elements I would have to verify from the dev team, and these are marked in the Notes section.
+Pokedex: I initially thought I was working on a Pokedex for a classic Pokemon game (because of how the data was named at the source), and then discovered it was for Pokemon Go instead. This means that the JSON content included some elements that required much more googling and searching than I had anticipated to describe them correctly. There are still some elements I would have to verify from the dev team, and these are marked in the Notes section.
 
 Customer complaints: I did not have access to all the information, such as authorization and error codes, so the former I simply left a reference to and the latter I added some commonly used codes to. I also chose to leave one list of 90 valid values out of the documentation here due to its length. I would have listed them below the Response table.
 
