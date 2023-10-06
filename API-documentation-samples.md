@@ -1,4 +1,4 @@
-Welcome to my API documentation samples! 
+Welcome to my API documentation samples! This is a part of my portfolio on technical writing.
 
 # Table of Contents
 1. [Introduction](#Introduction)
