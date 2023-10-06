@@ -1,6 +1,6 @@
 Welcome to my game dialogue sample!
 
-# Table of Contents
+## Table of Contents
 
 1. [Introduction](#Introduction)
 2. [Game context](#Game-context)
