@@ -75,7 +75,7 @@ GET https://www.consumerfinance.gov/data-research/consumer-complaints/search/
 |date_received_min|The earliest date of the returned data.|string|Optional|Format is YYYY-MM-DD. Default is earliest date recorded.|
 |page|The number of the returned page.|integer|Optional|Default is 1.|
 |searchField|The search field request selected for the returned data.|string|Optional|Valid values: all, company, complaint_what_happened. Default is all.|
-|size|The number of complaints returned on a page.|integer|Optional|Default is 25 results.|
+|size|The number of complaints returned on a page.|integer|Optional|Default is 25 complaints.|
 |sort|The order in which complaints are returned.|string|Optional|Valid values: created_date_desc, created_date_asc, relevance_desc, relevance_asc. Default is relevance_desc.|
 |tab|The method selected for how data is shown.|string|Optional|Valid values: Trends, List, Map. Default is Trends.|
 
