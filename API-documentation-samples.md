@@ -17,15 +17,19 @@ Welcome to my API documentation samples!
 
 # What are the goals of the document?
 
-Pokedex: This documentation aims to show my ability to document raw json data into a table. The data was found [here](https://github.com/jdorfman/awesome-json-datasets#gaming).
+Pokedex: This documentation aims to show my ability to document raw JSON data into a table. It documents information about Pokemon in a Pokedex entry. The data was found [here](https://github.com/jdorfman/awesome-json-datasets#gaming).
 
-Customer complaints: This documentation shows my ability to document API REST data. The data was found [here](https://catalog.data.gov/dataset/consumer-complaint-database).
+Customer complaints: This documentation shows my ability to document API REST data. The aim is to present it clearly and correctly. The data was found [here](https://catalog.data.gov/dataset/consumer-complaint-database).
+
+Still to come: potentially a section for documenting XML data.
 
 # What challenges did I face?
 
-Pokedex: I initially thought I was working on a Pokedex for a traditional Pokemon game, and then discovered it was for Pokemon GO instead. This means that the JSON content included some features I was unfamiliar with, and the documentation required much more googling and searching than I had anticipated. There are still some elements I would have to verify from the dev team, and these are marked in the Notes section.
+Pokedex: I initially thought I was working on a Pokedex for a classic Pokemon game (because of how the data was named at the source), and then discovered it was for Pokemon GO instead. This means that the JSON content included some elements that required much more googling and searching than I had anticipated to describe them correctly. There are still some elements I would have to verify from the dev team, and these are marked in the Notes section.
 
-Customer complaints: Some comments on challenges are written with _italic text_ in a Notes section.
+Customer complaints: I did not have access to all the information, such as authorization and error codes, so the former I simply left a reference to and the latter I added some commonly used codes to. I also chose to leave one list of 90 valid values out of the documentation here due to its length. I would have listed them below the Response table.
+
+Some comments on challenges are written with _italic text_ in a Notes section.
 
 # JSON Documentation for a Pokemon Go Pokedex
 
@@ -53,15 +57,13 @@ Represents a Pokemon's entry in a Pokedex for Pokemon GO.
 
 **Note:**
 
-"Verify" means that the specific meaning of an element is unclear and I would ask the dev team to verify it. Particularly, the difference between elements "spawn_chance" and "avg_spawns" is unclear.
+_"Verify" means that the specific meaning of an element is unclear and I would ask the dev team to verify it. Particularly, the difference between elements "spawn_chance" and "avg_spawns" is unclear._
 
 # API REST Documentation
 
-_UNDER CONSTRUCTION!!!_
-
 ## Retrieve a list of customer complaints
 
-Returns a list of consumer complaints detailing the date, product, issue, company's public response, company, state, and submission type.
+Returns a list of consumer complaints with details on the date, product, issue, company, company's response, state and ZIP code, and submission type.
 
 GET https://www.consumerfinance.gov/data-research/consumer-complaints/search/
 
@@ -72,13 +74,16 @@ GET https://www.consumerfinance.gov/data-research/consumer-complaints/search/
 |date_received_max|The most recent date of the returned data.|string|Optional|Format is YYYY-MM-DD. Default is today's date.|
 |date_received_min|The earliest date of the returned data.|string|Optional|Format is YYYY-MM-DD. Default is earliest date recorded.|
 |page|The number of the returned page.|integer|Optional|Default is 1.|
-|searchField|The search fields included in the returned data.|string|Optional|Default is all fields.|
+|searchField|The search field request selected for the returned data.|string|Optional|Valid values: all, company, complaint_what_happened. Default is all.|
 |size|The number of complaints returned on a page.|integer|Optional|Default is 10 results.|
 |sort|The order in which complaints are returned.|string|Optional|Valid values: created_date_desc, created_date_asc, relevance_desc, relevance_asc. Default is relevance_desc.|
 |tab|The method selected for how data is shown.|string|Optional|Valid values: Trends, List, Map. Default is Trends.|
 
 
 **Notes:**
+- **all** returns search results including all fields.
+- **company** returns search results within the field of company name.
+- **complaint_what_happened** returns search results within the field of consumer narration.
 - **created_date_desc** returns the most recent complaints to the earliest.
 - **created_date_asc** returns the earliest complaints to the most recent.
 - **relevance_desc** returns the most relevant complaints to the least relevant.
@@ -120,7 +125,7 @@ GET https://www.consumerfinance.gov/data-research/consumer-complaints/search/?da
 
 **Notes:**
 
-_The Issue section is not included here due to space. It would have 90 valid values._
+_The Issue section is not included in this portfolio due to its length. It would have 90 valid values._
 
 ### Sample response
 
@@ -162,3 +167,5 @@ The following table lists the returned HTTP status codes.
 _This information was not available to me, so I used some common error codes for the documentation sample._
 
 # Summary
+
+This portfolio has shown my skills in API documentation. As some of the notes show, the documentations are not perfect and could still be improved, but the ability to notice that is also a skill.
