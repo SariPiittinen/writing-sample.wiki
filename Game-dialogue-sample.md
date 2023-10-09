@@ -21,7 +21,7 @@ Second, the dialogue sample includes two systematic summaries of dialogue within
 |Dialogue sample|Dialogue options|Documentation format|Implementation|Voice acting|
 |---------------|----------------|--------------------|--------------|------------|
 |1|No|Excel sheet|A cutscene, or the player progressing the narrative by pressing a key|Full voice acting for both characters|
-|2|Yes|Interactive SVG-file|The player makes dialogue choices which affect relationships with NPCs|Full voice acting only for the NPC (Logan)|
+|2|Yes|Interactive SVG-file (here saved as a .png)|The player makes dialogue choices which affect relationships with NPCs|Full voice acting only for the NPC (Logan)|
 
 ### Why this document?
 It showcases my creativite writing skills as well as my ability to document game dialogue clearly, both with dialogue options and without.
@@ -48,6 +48,16 @@ Direction notes: We need a Jon Snow of Game of Thrones type voice to reflect a c
 ## Game dialogue document without dialogue options
 
 ![Screenshot of a game dialogue Excel sheet](https://github.com/SariPiittinen/writing-sample/blob/46160762190ef6ae0f46bfcfa62f34c3df079cc0/Game%20dialogue%20sample.png)
+
+**Notes:**
+**Actor** is the character speaking.
+**Cue** is the line to be recorded.
+**Context** is a description of what is happening in the context of the line.
+**Inflection** is a description how to deliver the line.
+**Location** is a description of where the dialogue takes place in the game world.
+**Area** is a number that helps to organize the dialogue based on the game area.
+**Effect** is for marking a required additional voice effect, like echo.
+**Filename** is the filename for the recorded voiceline.
 
 There is also a copy of the game dialogue in [Google Sheets](https://docs.google.com/spreadsheets/d/1RlzRPGLXU3QkPkLh6Jil4c2PKNn-a-DKmJ3nOkxNR3E/edit?usp=sharing).
 
