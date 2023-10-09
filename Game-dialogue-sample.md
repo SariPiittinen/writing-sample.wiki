@@ -66,6 +66,9 @@ There is also a copy of the game dialogue in [Google Sheets](https://docs.google
 
 ![Screenshot of a dialogue structure](https://github.com/SariPiittinen/writing-sample/blob/46160762190ef6ae0f46bfcfa62f34c3df079cc0/Game%20dialogue%20structure.png)
 
+**Notes:**
+* **Inflection** is a description of how to deliver the line and is here only included for the recorded lines (the opening line for the player-character Serafina, and following responses from the NPC Logan).
+
 ## Summary
 
 This section has included two different types of dialogue samples based on the same scene of a fictional game. Their documentation and concrete implementation are different based on whether the game has dialogue options for the player or not.
