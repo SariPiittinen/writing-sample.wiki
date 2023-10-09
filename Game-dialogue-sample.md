@@ -50,13 +50,21 @@ Direction notes: We need a Jon Snow of Game of Thrones type voice to reflect a c
 ![Screenshot of a game dialogue Excel sheet](https://github.com/SariPiittinen/writing-sample/blob/46160762190ef6ae0f46bfcfa62f34c3df079cc0/Game%20dialogue%20sample.png)
 
 **Notes:**
+
 **Actor** is the character speaking.
+
 **Cue** is the line to be recorded.
+
 **Context** is a description of what is happening in the context of the line.
+
 **Inflection** is a description how to deliver the line.
+
 **Location** is a description of where the dialogue takes place in the game world.
+
 **Area** is a number that helps to organize the dialogue based on the game area.
+
 **Effect** is for marking a required additional voice effect, like echo.
+
 **Filename** is the filename for the recorded voiceline.
 
 There is also a copy of the game dialogue in [Google Sheets](https://docs.google.com/spreadsheets/d/1RlzRPGLXU3QkPkLh6Jil4c2PKNn-a-DKmJ3nOkxNR3E/edit?usp=sharing).
