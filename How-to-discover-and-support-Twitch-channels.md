@@ -18,7 +18,7 @@ The main activities are to:
 
 The different types of content include, for example, gameplay, music, and art.
 
-This guide shows you how to get started with finding channels based on your interests and supporting streamers.
+This guide shows you how to get started with finding channels based on your interests and how to support streamers by following and subscribing to channels.
 
 # How to discover channels
 Here you find out how to discover channels (live streams) to watch on Twitch based on your interests.
