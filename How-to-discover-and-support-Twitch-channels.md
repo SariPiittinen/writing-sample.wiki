@@ -1,3 +1,5 @@
+_This project was created to practice how-to documentation skills learned on the Udemy course "Technical writing: How to write software documentation"._
+
 # Table of Contents
 1. [What is Twitch?](#what-is-twitch)
 2. [How to discover channels](#how-to-discover-channels)
@@ -9,7 +11,9 @@
    - [Gifting a specific viewer](#gifting-a-specific-viewer)
 
 # What is Twitch?
-[Twitch](https://www.twitch.tv/) is a website used for live streaming different types of content. Information here may be incompatible with the Twitch mobile app. _Content may be incorrect or outdated as of September 1st, 2023_.
+[Twitch](https://www.twitch.tv/) is a website used for live streaming different types of content. 
+
+Information here may be incompatible with the Twitch mobile app. _Content may be incorrect or outdated as of September 1st, 2023_.
 ## What can you do on Twitch?
 The main activities are to:
 - Watch, follow and subscribe to channels (live streams)
